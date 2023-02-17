@@ -3,8 +3,8 @@
 
 Este proyecto nos ayudara a tener un casacaron basico de un back-end para tenerlo disponible en cual quier momento 
 
-el proyecto esta alojado en el puerto por defectoC<localhost:3000>
+el proyecto esta alojado en el puerto por defecto <localhost:3000>
 
-por defecto el proyecto cuenta con configuraciones por defecto de expreess, mongodb,detenv en caso que si sea lo que necesita solo devera correl el siguiente comandoC<npm install> para que se descargen las dependencias importadas.
+por defecto el proyecto cuenta con configuraciones por defecto de expreess, mongodb,detenv en caso que si sea lo que necesita solo devera correl el siguiente comando <npm install> para que se descargen las dependencias importadas.
 
 en caso que se necesite cambiar ejp.la base de datos solo necesita importar el manejador que desee ya que la estructura es perfectamente adaptable
